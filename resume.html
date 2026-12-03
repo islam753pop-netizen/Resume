@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Резюме — Исламбек Зайридинов</title>
+<style>
+  :root {
+    --c-bg: #fff;
+    --c-left: #7b3fff;
+    --c-right: #ff3b30;
+    --c-text: #fff;
+    --c-name: #000;
+    --c-sub: #555;
+    --c-border: #e0e0e0;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: var(--c-bg); color: #222; }
+  .resume { display: flex; max-width: 1000px; margin: 24px auto; border: 1px solid var(--c-border); }
+  .left { width: 40%; background: var(--c-left); color: var(--c-text); padding: 24px; display: flex; flex-direction: column; gap: 18px; }
+  .right { flex: 1; padding: 24px; display: flex; flex-direction: column; gap: 24px; }
+  .header { display: flex; align-items: flex-start; gap: 16px; }
+  .photo { width: 140px; height: 180px; overflow: hidden; border-radius: 8px; border: 2px solid rgba(255,255,255,.4); }
+  .photo img { width: 100%; height: 100%; object-fit: cover; }
+  .name { margin: 0; font-size: 22px; font-weight: bold; }
+  .target { margin: 4px 0 0; font-size: 14px; opacity: .9; }
+  .contacts { margin-top: 12px; font-size: 14px; }
+  .contacts span { display: block; margin-top: 4px; }
+  .section-title { font-size: 16px; font-weight: bold; margin: 0 0 8px; }
+  .skills { margin-top: 4px; }
+  .skills li { margin: 4px 0; font-size: 14px; }
+  .edu { margin-top: 4px; font-size: 14px; }
+  .edu li { margin: 4px 0; }
+  .extra { font-size: 13px; margin-top: 4px; }
+  .extra li { margin: 4px 0; }
+  .red-block { background: var(--c-right); color: var(--c-text); padding: 16px; border-radius: 8px; }
+  .red-block h3 { margin: 0 0 8px; font-size: 16px; }
+  .red-block p { margin: 0; font-size: 14px; }
+  .red-block a { color: var(--c-text); text-decoration: underline; }
+  .footer { font-size: 12px; color: #777; margin-top: auto; }
+  @media (max-width: 768px) {
+    .resume { flex-direction: column; }
+    .left, .right { width: 100%; }
+  }
+</style>
+</head>
+<body>
+<div class="resume">
+  <div class="left">
+    <div class="header">
+      <div class="photo">
+        <img src="https://placehold.co/140x180/7b3fff/ffffff?text=Фото" alt="Фото">
+      </div>
+      <div>
+        <h1 class="name">Исламбек Зайридинов Фазилдинович</h1>
+        <p class="target">Целевая позиция: студент 1 курса.<br>Готовность к стажировке или частичной занятости.</p>
+        <div class="contacts">
+          <span>г. Дзержинский</span>
+          <span>Контакты: 79917346699</span>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="section-title">Навыки (сгруппированные, с честными уровнями)</div>
+      <ul class="skills">
+        <li>1) Ничего не умею.</li>
+        <li>2) Уровень учебный.</li>
+      </ul>
+    </div>
+
+    <div>
+      <div class="section-title">Образование</div>
+      <ul class="edu">
+        <li>ГБПОУ МО «Люберецкий техникум имени Героя Советского Союза, лётчика-космонавта Ю. А. Гагарина».</li>
+        <li>1 Курс — год окончания: 2029.</li>
+        <li>Пока что ничего.</li>
+      </ul>
+    </div>
+
+    <div>
+      <div class="section-title">Дополнительно</div>
+      <ul class="extra">
+        <li>Русский и чуть-чуть английский.</li>
+        <li>Готовность к графику — хоть каждый день.</li>
+        <li>Интересы, связанные со специальностью — с специальностью нет интересов.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="right">
+    <div class="red-block">
+      <h3>Цель и мотивация (2–3 строки)</h3>
+      <p>• Делать деньги, быть богатым.</p>
+      <h3>Учебные проекты и лабораторные работы (1–3 штуки)</h3>
+      <p><a href="https://github.com/islam753pop-netizen" target="_blank">https://github.com/islam753pop-netizen</a></p>
+    </div>
+  </div>
+</div>
+</body>
+</html>
